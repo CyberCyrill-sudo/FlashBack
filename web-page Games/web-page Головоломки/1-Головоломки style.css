@@ -1,4 +1,4 @@
-.name {
+﻿.name {
   text-align: center;
   width: 100%;
 }
@@ -112,5 +112,9 @@
 }
 #gravitat {
   width: 759px; height: 675px;
+  border: var(--border-red);
+}
+#Маджонг {
+  width: 970px; height: 675px;
   border: var(--border-red);
 }
